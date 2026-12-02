@@ -9,12 +9,13 @@ import GLOBE from 'vanta/dist/vanta.globe.min';
 import ReactMarkdown from 'react-markdown';
 import * as pdfjsLib from 'pdfjs-dist';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+const API_BASE_URL = process.env.REACT_APP_API_URL || "https://career-mind-ai-skill-swap-e9ya.vercel.app";
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
   'pdfjs-dist/build/pdf.worker.min.mjs',
   import.meta.url
 ).toString();
+
 
 function App() {
   const [darkMode, setDarkMode] = useState(true);
@@ -110,7 +111,7 @@ function App() {
     setLoading(true);
 
     try {
-      const response = await fetch('${API_BASE_URL}/chat', {
+      const response = await fetch(`${API_BASE_URL}/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message: textToSend, session_id: sessionId }),
@@ -202,7 +203,7 @@ function App() {
     setLoading(true);
 
     try {
-      const response = await fetch('${API_BASE_URL}/analyze-job-match', {
+      const response = await fetch(`${API_BASE_URL}/analyze-job-match`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
