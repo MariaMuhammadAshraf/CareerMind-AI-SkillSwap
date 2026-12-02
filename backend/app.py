@@ -9,7 +9,12 @@ from textblob import TextBlob
 app = Flask(__name__)
 CORS(app)
 
+<<<<<<< HEAD
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
+=======
+# 1. Setup Google GenAI Client
+client = genai.Client(api_key="AQ.Ab8RN6KTHBsNrXC9Eq66mn1vAKi5jmTVN5FvGntmLrViM6re-A") 
+>>>>>>> 6c7796791c3ff5a2bca206de7d8575b6729ea59d
 GEMINI_MODEL = "gemini-3.6-flash"
 
 interview_sessions = {}
