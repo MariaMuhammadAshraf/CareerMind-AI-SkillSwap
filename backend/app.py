@@ -1,5 +1,6 @@
  
 
+import os
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 from google import genai
@@ -8,6 +9,8 @@ from textblob import TextBlob
 app = Flask(__name__)
 CORS(app)
 
+client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
+GEMINI_MODEL = "gemini-3.6-flash"
 
 interview_sessions = {}
 
