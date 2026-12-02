@@ -9,7 +9,7 @@ import GLOBE from 'vanta/dist/vanta.globe.min';
 import ReactMarkdown from 'react-markdown';
 import * as pdfjsLib from 'pdfjs-dist';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || "https://career-mind-ai-skill-swap-e9ya.vercel.app";
+const API_BASE_URL = "https://career-mind-ai-skill-swap-e9ya.vercel.app";
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
   'pdfjs-dist/build/pdf.worker.min.mjs',
