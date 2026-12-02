@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/chat", "destination": "/backend/app.py" },
+    { "source": "/analyze-job-match", "destination": "/backend/app.py" },
+    { "source": "/api/(.*)", "destination": "/backend/app.py" },
+    { "source": "/(.*)", "destination": "/frontend/build/index.html" }
+  ]
+}
