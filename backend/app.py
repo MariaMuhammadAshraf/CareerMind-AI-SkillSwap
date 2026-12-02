@@ -5,7 +5,7 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 from google import genai
 from textblob import TextBlob
-from src.app import app
+ 
 app = Flask(__name__)
 CORS(app)
 

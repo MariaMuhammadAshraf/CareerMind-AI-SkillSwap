@@ -6,3 +6,5 @@ numpy
 nltk
 joblib
 groq
+google-genai
+textblob
