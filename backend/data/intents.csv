@@ -1,0 +1,26 @@
+text,intent
+Hi,greeting
+Hello,greeting
+Hey there,greeting
+Good morning,greeting
+I want to prepare for a python interview,interview_preparation
+Help me prepare for interviews,interview_preparation
+What are the python interview questions,python_questions
+Tell me about python lists and tuples,python_questions
+What is machine learning,machine_learning
+Explain linear regression,machine_learning
+How to write a resume,resume_help
+Can you check my resume,resume_help
+Give me career advice,career_advice
+How to become a software engineer,career_advice
+Start a mock interview,mock_interview
+Take my interview,mock_interview
+Recommend me some skills,skill_recommendation
+What should I learn for backend development,skill_recommendation
+How to find a job,job_search
+Job search tips,job_search
+Bye,goodbye
+Goodbye,goodbye
+See you later,goodbye
+What can you do,general_question
+Tell me about yourself,general_question

@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "question": "What is the difference between state and props in React?",
+    "keywords": ["mutable", "immutable", "component", "parent", "data"]
+  },
+  {
+    "id": 2,
+    "question": "How do you handle asynchronous operations in Node.js?",
+    "keywords": ["callbacks", "promises", "async", "await", "event loop"]
+  },
+  {
+    "id": 3,
+    "question": "Explain how Mongoose schema and models work in MongoDB.",
+    "keywords": ["collection", "document", "validation", "schema", "instance"]
+  }
+]

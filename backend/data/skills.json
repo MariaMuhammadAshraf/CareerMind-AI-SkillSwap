@@ -1,0 +1,7 @@
+{
+  "python developer": ["Python", "OOP Concepts", "Data Structures", "SQL", "REST APIs", "Git & GitHub"],
+  "frontend developer": ["HTML5/CSS3", "JavaScript (ES6+)", "React.js", "Tailwind CSS", "Git", "Redux"],
+  "backend developer": ["Node.js", "Express", "Python (Flask/Django)", "MongoDB", "SQL", "REST APIs"],
+  "data scientist": ["Python", "Pandas", "NumPy", "Machine Learning", "Scikit-learn", "SQL"],
+  "general": ["Python", "Git & GitHub", "REST APIs", "SQL", "Problem Solving"]
+}
